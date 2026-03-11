@@ -1,0 +1,12 @@
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\clients\CatalogServiceClient.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\plugins\Monitoring.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\routes\CatalogRoutes.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\Application.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\models\Models.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\plugins\Serialization.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\plugins\HTTP.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\plugins\Security.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\plugins\StatusPages.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\clients\InventoryServiceClient.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\routes\InventoryRoutes.kt
+C:\Users\krfolkes\aiapps\sbux-appmod-demo\templates\kotlin-bff-template\src\main\kotlin\com\eshop\bff\routes\HealthRoutes.kt
